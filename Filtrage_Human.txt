@@ -1,1 +1,1 @@
-telushelth.com
+*.telushelth.com
